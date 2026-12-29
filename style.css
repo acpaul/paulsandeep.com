@@ -232,13 +232,28 @@ footer .icons a:hover i{
     align-items: center;
     margin-top: 50px;
 }
-.button_div button{
+.button_div a.cv_btn{
+    display: inline-block;
     padding: 12px 50px;
     border: 1px solid black;
-    outline: none;
     background: black;
     color: white;
     border-radius: 9px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.button_div a.cv_btn:hover,
+.button_div a.cv_btn:focus{
+    background: #F2A204;
+    border-color: #F2A204;
+    color: black;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+.button_div a.cv_btn:focus-visible{
+    outline: 2px solid #F2A204;
+    outline-offset: 3px;
 }
 .msg_head{
     font-size: 16px;
