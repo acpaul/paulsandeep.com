@@ -121,6 +121,7 @@ footer .footer_links a{
     margin-right: 25px;
     color: black;
     font-size: 16px;
+    transition: opacity 0.2s ease, color 0.2s ease;
 }
 footer .footer_links a:last-child{
     margin-right: 0px;
@@ -130,6 +131,8 @@ footer .icons i.fa-linkedin{
 }
 footer .footer_links a:hover{
     text-decoration: none;
+    color: #F2A204;
+    opacity: 0.9;
 }
 footer .icons{
     display: flex;
@@ -146,6 +149,11 @@ footer .icons i{
     font-size: 22px;
     color: black;
     margin-right: 20px;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+footer .icons a:hover i{
+    color: #F2A204;
+    transform: translateY(-2px);
 }
 .bottom{
     background-color: #00000096;
